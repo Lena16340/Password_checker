@@ -1,0 +1,159 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family:'Times New Roman', Times, serif;
+    background-color: lightskyblue;;
+    max-width: 1050px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.container {
+    max-width: 500px;
+    margin: auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+header h1, p {
+    text-align: center;
+}
+
+.password input {
+    width: 100%;
+    padding: 7px;
+    display: block;
+    margin: 10px 0 5px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.password {
+    width: 100%;
+    padding: 7px;
+    max-width: 100%;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin: 10px 0 18px;
+    font-size: 16px;
+}
+
+.progress {
+    background-color: #e5e7eb;
+    height: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+#progressBar {
+    width: 0%;
+    height: 100%;
+    background-color: #e5a900;
+    transition: width 0.3s;
+}
+
+#checklist {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 22px;
+}
+
+#checklist li {
+    font-size: 14px;
+    margin: 8px 0;
+    color: #fb4b4b;
+}
+
+#checklist li.met {
+    color: #29946c;
+}
+
+.progress, #checklist {
+    display: none;
+}
+
+.button {
+    padding: 5px 30px;
+    margin-top: 15px;
+    cursor: pointer;
+    background-color: lightskyblue;
+    border: none;
+    border-radius: 5px;              
+    font-weight: bold;                                                                           
+}
+
+.button:hover {
+    background-color: deepskyblue;
+}
+
+.result {
+    margin-top: 20px;
+    padding: 15px;
+    text-align: center;
+    border: 2px solid #ccc;
+    border-radius: 9px;
+}
+
+.result h2 {
+    margin: 0 0 5px;
+}
+
+.result p {
+    margin: 5px 0;
+}
+
+.result.strong {
+    background-color: #e1f5e9;
+    border-color: #29946c;
+    color: #20744f;
+    font-size: 17px;
+}
+
+.result.moderate {
+    background-color: #fff5d9;
+    border-color: #e5a900;
+    color: #916600;
+    font-size: 17px;
+}
+
+.result.weak {
+    background-color: #fde5e5;
+    border-color: #d9534f;
+    color: #b52b27;
+    font-size: 17px;
+}
+
+.breach-warning {
+    background-color: #fde5e5;
+    color: #b52b27;
+    border: 2px solid #d9534f;
+    padding: 10px;
+    margin-top: 15px;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.breach-safe {
+    background-color: #e1f5e9;
+    color: #20744f;
+    border: 2px solid #29946c;
+    padding: 10px;
+    margin-top: 15px;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 17px;
+    font-weight: bold;
+}
+

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>JSON Password Checker</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>JSON Password Checker</h1>    
+            <p>Type any password to check its strength</p>
+        </header>
+
+        <form action="index.html" method="post">
+            <!-- Password input field -->
+            <div class="password">
+                <label for="passwordInput"><strong>Password:</strong></label>
+                <input type="password" id="passwordInput" name="password" placeholder="Enter your password:">
+            </div>
+            
+            <!-- Checkbox to show or hide the password -->
+            <div class="checkbox">
+                <input type="checkbox" id="showPassword" name="showPassword">
+                <label for="showPassword">Show Password</label>
+            </div>
+
+            <!-- Progress bar showing password strength -->
+            <div class="progress">
+                <div id="progressBar"></div>
+            </div>
+
+            <!-- List of password requirements -->
+            <ul id="checklist"></ul>
+
+            <!-- Button to check the password -->
+            <div class="button" id="button">
+                <p>Check Password</p>
+            </div>
+
+            <!-- Display the password strength result -->
+            <div class="result" id="result">
+                <h2>Enter a password</h2>
+                <p>Your password strength will appear here.</p>
+            </div>
+
+            <!-- Display the password breach information -->
+            <div class="breach" id="breach"></div>
+        </form>
+    </div>
+
+    <script src="js/script.js" defer></script>
+</body>
+</html>
